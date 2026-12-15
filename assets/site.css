@@ -127,8 +127,7 @@ section { padding: 28px 0 12px; }
   max-width: 220px !important;
   max-height: 94px !important;
 }
-.game-visual img.logo-square,
-.game-visual img.logo-gleam {
+.game-visual img.logo-square {
   max-width: 118px !important;
   max-height: 118px !important;
 }
@@ -160,11 +159,11 @@ section { padding: 28px 0 12px; }
   margin-bottom: 18px;
   filter: drop-shadow(0 16px 24px rgba(0,0,0,0.3));
 }
-.project-logo.logo-square,
-.project-logo.logo-gleam {
+.project-logo.logo-square {
   max-width: 118px !important;
   max-height: 118px !important;
 }
+.project-logo.logo-wide,
 .project-logo.logo-gloomvex {
   max-width: 220px !important;
   max-height: 94px !important;
@@ -229,11 +228,10 @@ footer { padding: 36px 0 54px; color: var(--muted); }
   .game-visual { min-height: 180px; padding: 22px; }
   .game-visual img.logo-wide,
   .game-visual img.logo-gloomvex,
+  .project-logo.logo-wide,
   .project-logo.logo-gloomvex { max-width: 200px !important; max-height: 86px !important; }
   .game-visual img.logo-square,
-  .game-visual img.logo-gleam,
-  .project-logo.logo-square,
-  .project-logo.logo-gleam { max-width: 104px !important; max-height: 104px !important; }
+  .project-logo.logo-square { max-width: 104px !important; max-height: 104px !important; }
 }
 
 /* --- Text-Logo-Platzhalter (Nullbreak Protocol, bis PNG vorliegt) --- */
